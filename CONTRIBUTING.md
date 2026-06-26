@@ -18,7 +18,7 @@ pip install -e ".[dev]"              # опционально: pytest, pre-commi
 
 - **`core/` не трогаем.** Это вендорный движок из
   [ilyautov/marketplaces-mcp-ru](https://github.com/ilyautov/marketplaces-mcp-ru)
-  (MIT, см. `NOTICE`). Вся специфика МойСклада — в `moysklad_mcp/`, адаптируем в
+  (MIT, см. `NOTICE`). Вся специфика МойСклад — в `moysklad_mcp/`, адаптируем в
   своём слое (как `_build_headers`, `GuardedClient`). Улучшения движка — апстримом
   Илье, не форком core.
 - **Safety прежде всего.** Любой мутирующий метод в каталоге помечается `write` или

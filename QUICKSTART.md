@@ -1,6 +1,6 @@
 # QUICKSTART — установка moysklad-mcp за несколько минут
 
-Цель: подключить ваш аккаунт МойСклада к ИИ-клиенту (Claude Desktop, Claude Code,
+Цель: подключить ваш аккаунт МойСклад к ИИ-клиенту (Claude Desktop, Claude Code,
 Codex, OpenCode, Cursor, Cowork) без ручного редактирования JSON и без `pip install`.
 Зависимости ставит сам `serve.py` при первом запуске.
 
@@ -8,7 +8,7 @@ Codex, OpenCode, Cursor, Cowork) без ручного редактирован�
 
 - **Python 3.10+** (`python3 --version`; Windows: `py -3 --version`). Нет — поставьте
   с [python.org](https://python.org) (Windows: отметьте «Add python.exe to PATH»).
-- **Токен МойСклада:** Настройки → Пользователи → Токены доступа → создать Bearer-токен.
+- **Токен МойСклад:** Настройки → Пользователи → Токены доступа → создать Bearer-токен.
 
 ## 1. Получить код
 

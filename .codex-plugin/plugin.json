@@ -1,7 +1,7 @@
 {
   "name": "moysklad-mcp-ru",
   "version": "0.1.0",
-  "description": "MCP-сервер для МойСклада (JSON API 1.2): остатки, товары, заказы, документы, отчёты и запись документов через API. Schema-driven каталог, safety-гейт на запись (два гейта), копейки↔рубли, мультикабинет, поиск по-русски. | MCP server for MoySklad JSON API 1.2: stock, products, orders, documents, reports and document writes; schema-driven catalog, two-stage write safety gate.",
+  "description": "MCP-сервер для МойСклад (JSON API 1.2): остатки, товары, заказы, документы, отчёты и запись документов через API. Schema-driven каталог, safety-гейт на запись (два гейта), копейки↔рубли, мультикабинет, поиск по-русски. | MCP server for MoySklad JSON API 1.2: stock, products, orders, documents, reports and document writes; schema-driven catalog, two-stage write safety gate.",
   "author": {
     "name": "Pavel Nikitin",
     "email": "pavel.nikitin92@gmail.com",
